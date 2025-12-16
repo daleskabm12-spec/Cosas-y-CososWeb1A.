@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cosas y Cosos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #f0f4ff, #e8fff3);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .logo {
+      background: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .logo img {
+      max-width: 250px;
+    }
+
+    .banner img {
+      width: 100%;
+      display: block;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+    }
+
+    section {
+      background: white;
+      padding: 16px;
+      border-radius: 12px;
+      margin: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 6px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background: #22c55e;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+
+    th {
+      background: #f3f4f6;
+    }
+
+    footer {
+      text-align: center;
+      margin: 20px;
+      opacity: 0.7;
+    }
+
+    .coso {
+      display: none;
+      margin-top: 10px;
+      padding: 10px;
+      background: #fde68a;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- BANNER -->
+  <div class="banner">
+    <img src="https://scontent.ftcq3-1.fna.fbcdn.net/v/t39.30808-6/592198041_1170479795194233_3335641823287129332_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=cc71e4&_nc_eui2=AeGUDB9LjLYmbK_9XJRyH3--zbZJanN9cxLNtklqc31zErLYO-XNTixAetvazPjhfcIBwJqODi_dtdjc9lbURFdN&_nc_ohc=7ekz4elTxzwQ7kNvwFvyXPQ&_nc_oc=AdkvqdRJuA-0r6V9qBsybUX48zcL_JXefs0wT0OGvIWp5mgC1lYK2yZuXFmVdOCFeTsxhajXeIhezIgenENdctLM&_nc_zt=23&_nc_ht=scontent.ftcq3-1.fna&_nc_gid=GvZ65bcndVYtt2iw6QJebA&oh=00_AfnZJqVlWgBak--Zytzow3ekFegPjGwgIXnfLoaM8tW8YA&oe=6947C586" alt="Bienvenido Diciembre">
+  </div>
+
+  <header>
+    <h1>ƈσʂαʂ ყ ƈσʂσʂ</h1>
+    <p>Una página que te ofrece diversidad de productos para tu hogar 🎄</p>
+  </header>
+
+  <section>
+    <h2>Productos disponibles</h2>
+    <ul>
+      <li>Vaso de Hello Kitty navideño</li>
+      <li>Esferas de Navidad</li>
+      <li>Tetera navideña</li>
+      <li>Patilarga navideña</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>🎁 Cupón</h2>
+    <button onclick="mostrarCoso()">Mostrar cupón</button>
+    <div id="coso" class="coso">10% de descuento 🎉</div>
+  </section>
+
+  <section>
+    <h2>📊 Tabla de productos</h2>
+    <table>
+      <tr>
+        <th>Producto</th>
+        <th>Precio</th>
+      </tr>
+      <tr>
+        <td>Tazas navideñas</td>
+        <td>$150</td>
+      </tr>
+      <tr>
+        <td>Esferas</td>
+        <td>$36</td>
+      </tr>
+      <tr>
+        <td>Luces</td>
+        <td>$70</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- RESEÑA -->
+  <section>
+    <h2>✍️ Deja tu reseña</h2>
+    <form onsubmit="enviarResena(event)">
+      <label>
+        Tu nombre:
+        <input type="text" required>
+      </label>
+
+      <label>
+        ¿Qué te pareció?
+        <select required>
+          <option value="">Selecciona</option>
+          <option>Me encantó</option>
+          <option>Agradable</option>
+          <option>Pueden mejorar</option>
+        </select>
+      </label>
+
+      <label>
+        Escribe tu reseña:
+        <textarea rows="4" placeholder="Cuéntanos tu experiencia..." required></textarea>
+      </label>
+
+      <button type="submit">Enviar reseña</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Hecho con ❤️ por Daleska, Yiovo y Cosas y Cosos</p>
+  </footer>
+
+  <script>
+    function mostrarCoso() {
+      const coso = document.getElementById("coso");
+      coso.style.display = coso.style.display === "block" ? "none" : "block";
+    }
+
+    function enviarResena(e) {
+      e.preventDefault();
+      alert("¡Gracias por tu reseña! ⭐");
+      e.target.reset();
+    }
+  </script>
+
+</body>
+</html>
